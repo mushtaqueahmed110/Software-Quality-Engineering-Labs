@@ -1,0 +1,3 @@
+Prompt message: Please enter your name
+Prompt response: You entered Mushtaque Ahmed
+TEST PASSED: Prompt input and response verified.
